@@ -1,8 +1,8 @@
 {
  "hourly": {
   "command": "hourly",
-  "started": "2026-12-11T17:44:30+00:00",
-  "finished": "2026-12-11T17:44:40+00:00",
+  "started": "2026-12-12T03:50:14+00:00",
+  "finished": "2026-12-12T03:50:20+00:00",
   "steps": [
    {
     "step": "kalshi",
@@ -12,8 +12,8 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-11T18:33:19+00:00",
-  "finished": "2026-12-11T18:34:29+00:00",
+  "started": "2026-12-12T07:20:40+00:00",
+  "finished": "2026-12-12T07:21:53+00:00",
   "steps": [
    {
     "step": "kalshi_books",
@@ -23,8 +23,8 @@
  },
  "daily": {
   "command": "daily",
-  "started": "2026-12-11T03:30:05+00:00",
-  "finished": "2026-12-11T03:32:17+00:00",
+  "started": "2026-12-12T03:35:23+00:00",
+  "finished": "2026-12-12T04:07:18+00:00",
   "steps": [
    {
     "step": "equities",
@@ -32,7 +32,8 @@
    },
    {
     "step": "fred",
-    "status": "ok"
+    "status": "failed",
+    "error": "ChunkedEncodingError: (\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
    },
    {
     "step": "edgar",
