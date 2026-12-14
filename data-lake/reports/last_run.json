@@ -12,8 +12,8 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-13T05:33:28+00:00",
-  "finished": "2026-12-13T09:43:43+00:00",
+  "started": "2026-12-14T05:44:52+00:00",
+  "finished": "2026-12-14T09:01:25+00:00",
   "steps": [
    {
     "step": "kalshi_books",
