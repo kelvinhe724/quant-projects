@@ -1,8 +1,8 @@
 {
  "hourly": {
   "command": "hourly",
-  "started": "2026-12-12T14:35:45+00:00",
-  "finished": "2026-12-12T15:07:52+00:00",
+  "started": "2026-12-16T08:32:17+00:00",
+  "finished": "2026-12-16T08:32:25+00:00",
   "steps": [
    {
     "step": "kalshi",
@@ -12,20 +12,19 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-15T13:32:33+00:00",
-  "finished": "2026-12-15T15:46:21+00:00",
+  "started": "2026-12-16T08:53:05+00:00",
+  "finished": "2026-12-16T08:54:34+00:00",
   "steps": [
    {
     "step": "kalshi_books",
-    "status": "failed",
-    "error": "ConnectionError: HTTPSConnectionPool(host='api.elections.kalshi.com', port=443): Max retries exceeded with url: /trade-api/v2/markets?status=open&limit=1000&mve_filter=exclude (Caused by NameResolutionError(\"HTTPSConnection(host='api.elections.kalshi.com', port=443): Failed to resolve 'api.elections.kalshi.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+    "status": "ok"
    }
   ]
  },
  "daily": {
   "command": "daily",
-  "started": "2026-12-12T03:35:23+00:00",
-  "finished": "2026-12-12T04:07:18+00:00",
+  "started": "2026-12-16T03:30:06+00:00",
+  "finished": "2026-12-16T03:32:54+00:00",
   "steps": [
    {
     "step": "equities",
@@ -33,8 +32,7 @@
    },
    {
     "step": "fred",
-    "status": "failed",
-    "error": "ChunkedEncodingError: (\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
+    "status": "ok"
    },
    {
     "step": "edgar",
