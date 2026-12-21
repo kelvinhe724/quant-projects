@@ -1,8 +1,8 @@
 {
  "hourly": {
   "command": "hourly",
-  "started": "2026-12-21T08:27:32+00:00",
-  "finished": "2026-12-21T08:27:40+00:00",
+  "started": "2026-12-21T18:29:49+00:00",
+  "finished": "2026-12-21T18:29:59+00:00",
   "steps": [
    {
     "step": "kalshi",
@@ -12,8 +12,8 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-21T08:56:54+00:00",
-  "finished": "2026-12-21T08:58:25+00:00",
+  "started": "2026-12-21T18:30:56+00:00",
+  "finished": "2026-12-21T18:32:27+00:00",
   "steps": [
    {
     "step": "kalshi_books",
