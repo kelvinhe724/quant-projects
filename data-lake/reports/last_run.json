@@ -1,8 +1,8 @@
 {
  "hourly": {
   "command": "hourly",
-  "started": "2026-12-21T18:29:49+00:00",
-  "finished": "2026-12-21T18:29:59+00:00",
+  "started": "2026-12-22T08:33:00+00:00",
+  "finished": "2026-12-22T08:33:08+00:00",
   "steps": [
    {
     "step": "kalshi",
@@ -12,8 +12,8 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-21T18:30:56+00:00",
-  "finished": "2026-12-21T18:32:27+00:00",
+  "started": "2026-12-22T08:52:48+00:00",
+  "finished": "2026-12-22T08:54:18+00:00",
   "steps": [
    {
     "step": "kalshi_books",
@@ -23,8 +23,8 @@
  },
  "daily": {
   "command": "daily",
-  "started": "2026-12-18T03:37:58+00:00",
-  "finished": "2026-12-19T20:46:17+00:00",
+  "started": "2026-12-22T03:30:06+00:00",
+  "finished": "2026-12-22T03:32:41+00:00",
   "steps": [
    {
     "step": "equities",
@@ -32,8 +32,7 @@
    },
    {
     "step": "fred",
-    "status": "failed",
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
+    "status": "ok"
    },
    {
     "step": "edgar",
