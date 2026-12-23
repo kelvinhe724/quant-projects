@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T17:35:14.738384+00:00",
+ "generated_at": "2026-12-23T06:20:34.720607+00:00",
  "datasets": {
   "equities_daily": {
    "parts": 698,
-   "rows": 3476063,
+   "rows": 3476075,
    "last": "2026-12-21 00:00:00",
    "stale": false,
    "gaps": [
@@ -22,8 +22,8 @@
   },
   "fred": {
    "parts": 20,
-   "rows": 194102,
-   "last": "2026-12-18 00:00:00",
+   "rows": 194120,
+   "last": "2026-12-21 00:00:00",
    "stale": false,
    "gaps": [
     {
@@ -50,16 +50,11 @@
    "dupes": 0
   },
   "kalshi_markets": {
-   "parts": 84,
-   "rows": 6445000,
-   "last": "2026-12-22 17:35:02+00:00",
+   "parts": 85,
+   "rows": 6450000,
+   "last": "2026-12-23 06:20:22+00:00",
    "stale": false,
    "gaps": [
-    {
-     "after": "2026-12-12 14:35:45+00:00",
-     "before": "2026-12-16 01:30:41+00:00",
-     "missing": 82
-    },
     {
      "after": "2026-12-17 21:14:22+00:00",
      "before": "2026-12-19 21:19:09+00:00",
@@ -71,9 +66,9 @@
      "missing": 15
     },
     {
-     "after": "2026-12-12 03:50:14+00:00",
-     "before": "2026-12-12 14:35:45+00:00",
-     "missing": 10
+     "after": "2026-12-22 17:35:02+00:00",
+     "before": "2026-12-23 06:20:22+00:00",
+     "missing": 12
     },
     {
      "after": "2026-12-19 22:19:23+00:00",
@@ -89,16 +84,11 @@
    "dupes": 0
   },
   "kalshi_books": {
-   "parts": 84,
-   "rows": 8705442,
-   "last": "2026-12-22 17:35:02+00:00",
+   "parts": 85,
+   "rows": 8709985,
+   "last": "2026-12-23 06:20:22+00:00",
    "stale": false,
    "gaps": [
-    {
-     "after": "2026-12-12 14:35:45+00:00",
-     "before": "2026-12-16 01:30:41+00:00",
-     "missing": 82
-    },
     {
      "after": "2026-12-17 21:14:22+00:00",
      "before": "2026-12-19 21:19:09+00:00",
@@ -110,9 +100,9 @@
      "missing": 15
     },
     {
-     "after": "2026-12-12 03:50:14+00:00",
-     "before": "2026-12-12 14:35:45+00:00",
-     "missing": 10
+     "after": "2026-12-22 17:35:02+00:00",
+     "before": "2026-12-23 06:20:22+00:00",
+     "missing": 12
     },
     {
      "after": "2026-12-19 22:19:23+00:00",
@@ -128,92 +118,118 @@
    "dupes": 0
   },
   "kalshi_books_5m": {
-   "parts": 1007,
-   "rows": 35639935,
-   "last": "2026-12-22 17:27:40+00:00",
+   "parts": 1012,
+   "rows": 35698834,
+   "last": "2026-12-23 06:16:50+00:00",
    "stale": false,
-   "gaps": [],
+   "gaps": [
+    {
+     "after": "2026-12-22 23:17:35+00:00",
+     "before": "2026-12-23 04:20:58+00:00",
+     "missing": 60
+    },
+    {
+     "after": "2026-12-22 18:57:40+00:00",
+     "before": "2026-12-22 23:17:35+00:00",
+     "missing": 51
+    },
+    {
+     "after": "2026-12-23 04:20:58+00:00",
+     "before": "2026-12-23 05:42:26+00:00",
+     "missing": 15
+    },
+    {
+     "after": "2026-12-22 17:47:38+00:00",
+     "before": "2026-12-22 18:57:40+00:00",
+     "missing": 13
+    },
+    {
+     "after": "2026-12-23 05:42:26+00:00",
+     "before": "2026-12-23 06:03:34+00:00",
+     "missing": 3
+    }
+   ],
    "dupes": 0
   },
   "edgar_8k": {
-   "parts": 1011,
-   "rows": 12668,
-   "last": "2026-12-21 00:00:00",
+   "parts": 1012,
+   "rows": 12683,
+   "last": "2026-12-22 00:00:00",
    "stale": false,
    "gaps": [],
    "dupes": 0
   },
   "crypto_l2": {
-   "parts": 1859,
-   "rows": 9475604,
-   "last": "2026-12-22 17:34:51+00:00",
+   "parts": 1871,
+   "rows": 9480853,
+   "last": "2026-12-23 06:20:32+00:00",
    "stale": false,
    "gaps": [
     {
-     "after": "2026-12-22 09:38:19+00:00",
-     "before": "2026-12-22 09:38:56+00:00",
-     "missing": 36
+     "after": "2026-12-23 00:30:28+00:00",
+     "before": "2026-12-23 02:15:08+00:00",
+     "missing": 6279
     },
     {
-     "after": "2026-12-22 09:43:00+00:00",
-     "before": "2026-12-22 09:43:37+00:00",
-     "missing": 36
+     "after": "2026-12-23 00:30:28+00:00",
+     "before": "2026-12-23 02:15:08+00:00",
+     "missing": 6279
     },
     {
-     "after": "2026-12-22 09:38:19+00:00",
-     "before": "2026-12-22 09:38:56+00:00",
-     "missing": 36
+     "after": "2026-12-22 21:44:47+00:00",
+     "before": "2026-12-22 22:53:22+00:00",
+     "missing": 4114
     },
     {
-     "after": "2026-12-22 09:43:00+00:00",
-     "before": "2026-12-22 09:43:37+00:00",
-     "missing": 36
+     "after": "2026-12-22 21:44:47+00:00",
+     "before": "2026-12-22 22:53:21+00:00",
+     "missing": 4113
     },
     {
-     "after": "2026-12-22 09:25:05+00:00",
-     "before": "2026-12-22 09:25:37+00:00",
-     "missing": 31
+     "after": "2026-12-22 20:37:20+00:00",
+     "before": "2026-12-22 21:44:41+00:00",
+     "missing": 4040
     },
     {
-     "after": "2026-12-22 09:25:05+00:00",
-     "before": "2026-12-22 09:25:37+00:00",
-     "missing": 31
+     "after": "2026-12-22 20:37:20+00:00",
+     "before": "2026-12-22 21:44:41+00:00",
+     "missing": 4040
     },
     {
-     "after": "2026-12-22 13:13:03+00:00",
-     "before": "2026-12-22 13:13:08+00:00",
-     "missing": 4
+     "after": "2026-12-22 23:25:20+00:00",
+     "before": "2026-12-23 00:30:21+00:00",
+     "missing": 3900
     },
     {
-     "after": "2026-12-22 13:13:08+00:00",
-     "before": "2026-12-22 13:13:13+00:00",
-     "missing": 4
+     "after": "2026-12-22 23:25:20+00:00",
+     "before": "2026-12-23 00:30:21+00:00",
+     "missing": 3900
     },
     {
-     "after": "2026-12-22 13:13:13+00:00",
-     "before": "2026-12-22 13:13:18+00:00",
-     "missing": 4
+     "after": "2026-12-23 03:00:45+00:00",
+     "before": "2026-12-23 04:01:52+00:00",
+     "missing": 3666
     },
     {
-     "after": "2026-12-22 13:13:18+00:00",
-     "before": "2026-12-22 13:13:23+00:00",
-     "missing": 4
+     "after": "2026-12-23 03:00:45+00:00",
+     "before": "2026-12-23 04:01:52+00:00",
+     "missing": 3666
     }
    ],
    "dupes": 0
   },
   "crypto_klines_1m": {
    "parts": 36,
-   "rows": 3113280,
-   "last": "2026-12-21 23:59:00+00:00",
+   "rows": 3116160,
+   "last": "2026-12-22 23:59:00+00:00",
    "stale": false,
    "gaps": [],
    "dupes": 0
   },
   "crypto_bookdepth": {
    "parts": 5,
-   "rows": 9327480,
-   "last": "2026-12-20 23:59:31+00:00",
+   "rows": 9396600,
+   "last": "2026-12-21 23:59:31+00:00",
    "stale": false,
    "gaps": [
     {
@@ -230,96 +246,96 @@
    "dupes": 0
   },
   "options": {
-   "parts": 3,
-   "rows": 103916,
-   "last": "2026-12-21 21:35:06",
+   "parts": 4,
+   "rows": 151052,
+   "last": "2026-12-22 21:44:25",
    "stale": false,
    "gaps": [],
    "dupes": 0,
    "sessions": {
     "open": "2026-12-22",
-    "midday": "2026-12-21",
-    "close": "2026-12-21"
+    "midday": "2026-12-22",
+    "close": "2026-12-22"
    }
   }
  },
  "disk": {
-  "bytes": 4921681800,
-  "free_bytes": 22250446848,
-  "window_days": 6.71,
-  "growth_per_day": 47238607.57425607,
-  "runway_days": 471.0224960171343,
+  "bytes": 4940164617,
+  "free_bytes": 25800933376,
+  "window_days": 6.1,
+  "growth_per_day": 48196975.63558134,
+  "runway_days": 535.3226636268957,
   "low": false,
   "datasets": {
-   "crypto_bookdepth": {
-    "bytes": 141146642,
-    "growth_per_day": 1585481.9486037462,
-    "runway_days": 14033.86955467695
-   },
-   "crypto_perp_klines_1m": {
-    "bytes": 179085950,
-    "growth_per_day": 0.0,
-    "runway_days": null
-   },
-   "crypto_klines_1m": {
-    "bytes": 222679381,
-    "growth_per_day": 309197.8050207473,
-    "runway_days": 71961.85253160833
-   },
-   "edgar_8k": {
-    "bytes": 214509862,
-    "growth_per_day": 219377.6689112308,
-    "runway_days": 101425.30440052877
-   },
    "crypto_funding": {
     "bytes": 157655,
     "growth_per_day": 0.0,
     "runway_days": null
    },
-   "equities_daily": {
-    "bytes": 155733740,
-    "growth_per_day": 22842.82422802842,
-    "runway_days": 974067.2443076646
-   },
    "options": {
-    "bytes": 917650926,
-    "growth_per_day": 8692995.943160769,
-    "runway_days": 2559.583254551681
+    "bytes": 932220409,
+    "growth_per_day": 11869609.341383645,
+    "runway_days": 2173.69692918574
    },
-   "fred": {
-    "bytes": 2090533,
-    "growth_per_day": 162.2372372290025,
-    "runway_days": 137147594.64618385
+   "crypto_klines_1m": {
+    "bytes": 222879236,
+    "growth_per_day": 201089.13099666729,
+    "runway_days": 128305.95690638102
    },
-   "okx_trades_1m": {
-    "bytes": 4724580,
-    "growth_per_day": 0.0,
-    "runway_days": null
-   },
-   "kalshi_books": {
-    "bytes": 28882840,
-    "growth_per_day": 406312.2107438601,
-    "runway_days": 54761.9447795201
+   "equities_daily": {
+    "bytes": 155734366,
+    "growth_per_day": 12467.337006726983,
+    "runway_days": 2069482.3090190494
    },
    "kalshi_markets": {
-    "bytes": 72413103,
-    "growth_per_day": 813631.3650014307,
-    "runway_days": 27347.085922579783
+    "bytes": 72490902,
+    "growth_per_day": 797222.264627719,
+    "runway_days": 32363.538401738355
    },
    "crypto_l2 2": {
     "bytes": 871329,
     "growth_per_day": 0.0,
     "runway_days": null
    },
-   "crypto_l2": {
-    "bytes": 2889663106,
-    "growth_per_day": 33150177.81539065,
-    "runway_days": 671.2014328221725
+   "kalshi_books": {
+    "bytes": 28905836,
+    "growth_per_day": 394014.19407528936,
+    "runway_days": 65482.24344189459
+   },
+   "crypto_perp_klines_1m": {
+    "bytes": 179085950,
+    "growth_per_day": 0.0,
+    "runway_days": null
+   },
+   "fred": {
+    "bytes": 2090728,
+    "growth_per_day": 116.84492403481129,
+    "runway_days": 220813472.12235937
    },
    "kalshi_books_5m": {
-    "bytes": 92072153,
-    "growth_per_day": 2038427.7559583813,
-    "runway_days": 10915.49444563896
+    "bytes": 92236632,
+    "growth_per_day": 1972244.8103726907,
+    "runway_days": 13082.01357169471
+   },
+   "edgar_8k": {
+    "bytes": 214606500,
+    "growth_per_day": 99094.49213182309,
+    "runway_days": 260366.9772249059
+   },
+   "crypto_l2": {
+    "bytes": 2892001594,
+    "growth_per_day": 31769981.127619542,
+    "runway_days": 812.1167359954679
+   },
+   "crypto_bookdepth": {
+    "bytes": 142158900,
+    "growth_per_day": 1081136.0924431994,
+    "runway_days": 23864.64900796523
+   },
+   "okx_trades_1m": {
+    "bytes": 4724580,
+    "growth_per_day": 0.0,
+    "runway_days": null
    }
   },
   "history": [
@@ -436,11 +452,31 @@
      "fred": 2090015,
      "equities_daily": 155698489
     }
+   },
+   {
+    "at": "2026-12-23T05:17:45.884339+00:00",
+    "bytes": {
+     "kalshi_books_5m": 92155758,
+     "crypto_funding": 157655,
+     "crypto_l2 2": 871329,
+     "crypto_klines_1m": 222879236,
+     "edgar_8k": 214606500,
+     "equities_daily": 155734366,
+     "kalshi_markets": 72413103,
+     "crypto_l2": 2891065748,
+     "crypto_perp_klines_1m": 179085950,
+     "okx_trades_1m": 4724580,
+     "crypto_bookdepth": 142158900,
+     "fred": 2090728,
+     "options": 932220409,
+     "kalshi_books": 28882840
+    }
    }
   ]
  },
  "problems": [
-  "crypto_l2 bybit: no rows in 24h"
+  "crypto_l2 bybit: no rows in 24h",
+  "kalshi_books_5m: 166 of 288 snapshots on 2026-12-22, under 60%"
  ],
  "ok": false,
  "splices": {
@@ -2262,5 +2298,5 @@
   "adj_count": 810,
   "jump_count": 5
  },
- "summary": "crypto_l2 bybit: no rows in 24h; lake 4.9 GB, +47 MB/day, disk full in 471 days"
+ "summary": "crypto_l2 bybit: no rows in 24h; kalshi_books_5m: 166 of 288 snapshots on 2026-12-22, under 60%; lake 4.9 GB, +48 MB/day, disk full in 535 days"
 }
