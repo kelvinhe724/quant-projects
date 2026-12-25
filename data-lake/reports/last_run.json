@@ -1,8 +1,8 @@
 {
  "hourly": {
   "command": "hourly",
-  "started": "2026-12-24T17:45:27+00:00",
-  "finished": "2026-12-24T17:45:38+00:00",
+  "started": "2026-12-25T08:48:56+00:00",
+  "finished": "2026-12-25T08:49:04+00:00",
   "steps": [
    {
     "step": "kalshi",
@@ -12,8 +12,8 @@
  },
  "kalshi-books": {
   "command": "kalshi-books",
-  "started": "2026-12-24T18:28:36+00:00",
-  "finished": "2026-12-24T18:30:06+00:00",
+  "started": "2026-12-25T08:55:31+00:00",
+  "finished": "2026-12-25T08:57:00+00:00",
   "steps": [
    {
     "step": "kalshi_books",
@@ -23,8 +23,8 @@
  },
  "daily": {
   "command": "daily",
-  "started": "2026-12-24T03:30:23+00:00",
-  "finished": "2026-12-24T03:52:58+00:00",
+  "started": "2026-12-25T03:30:05+00:00",
+  "finished": "2026-12-25T03:33:04+00:00",
   "steps": [
    {
     "step": "equities",
